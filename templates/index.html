@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Website giới thiệu và quan sát chuyển động Brown.">
     <title>Chuyển động Brown | Brownian Motion</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="/static/css/style.css">
 </head>
 <body>
     <header class="site-header">
@@ -33,8 +33,7 @@
 
             <div class="video-frame" id="video">
                 <video controls playsinline preload="metadata">
-                    <source src="{{ url_for('static', filename='video/brownian.mp4') }}"
-                            type="video/mp4">
+                    <source src="/static/video/brownian.mp4" type="video/mp4">
                     Trình duyệt của bạn không hỗ trợ phát video.
                 </video>
                 <p class="video-caption">Video minh họa chuyển động Brown</p>
