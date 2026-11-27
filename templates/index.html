@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website giới thiệu và quan sát chuyển động Brown.">
+    <title>Chuyển động Brown | Brownian Motion</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="Brownian Motion - Trang chủ">
+            <span class="brand-mark" aria-hidden="true">⚛</span>
+            <span>BROWNIAN MOTION</span>
+        </a>
+        <nav class="navigation" aria-label="Điều hướng chính">
+            <a class="nav-link active" href="#home">Trang chủ</a>
+            <a class="nav-link" href="#video">Hiện tượng</a>
+            <a class="nav-link" href="#observation">Cách quan sát</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow">PHYSICS · PARTICLE MOTION</p>
+                <h1>Chuyển động <span>Brown</span></h1>
+                <p class="intro">
+                    Khám phá chuyển động ngẫu nhiên của các hạt nhỏ
+                    trong môi trường chất lỏng.
+                </p>
+                <a class="primary-button" href="#video">
+                    <span aria-hidden="true">▶</span>
+                    Bắt đầu quan sát
+                </a>
+            </div>
+
+            <div class="video-frame" id="video">
+                <video controls playsinline preload="metadata">
+                    <source src="{{ url_for('static', filename='video/brownian.mp4') }}"
+                            type="video/mp4">
+                    Trình duyệt của bạn không hỗ trợ phát video.
+                </video>
+                <p class="video-caption">Video minh họa chuyển động Brown</p>
+            </div>
+        </section>
+
+        <section class="observation-section" id="observation">
+            <div class="section-title">
+                <span></span>
+                <h2>Cách quan sát hiện tượng</h2>
+                <span></span>
+            </div>
+
+            <div class="steps">
+                <article class="step-card">
+                    <span class="step-number">01</span>
+                    <div class="step-icon" aria-hidden="true">◉</div>
+                    <h3>Quan sát vị trí ban đầu</h3>
+                    <p>Xác định vị trí của hạt tại thời điểm bắt đầu quan sát.</p>
+                </article>
+
+                <article class="step-card">
+                    <span class="step-number">02</span>
+                    <div class="step-icon clock-icon" aria-hidden="true">◷</div>
+                    <h3>Theo dõi chuyển động</h3>
+                    <p>Quan sát sự thay đổi vị trí của hạt theo thời gian.</p>
+                </article>
+
+                <article class="step-card">
+                    <span class="step-number">03</span>
+                    <div class="step-icon path-icon" aria-hidden="true">〰</div>
+                    <h3>Nhận xét quỹ đạo</h3>
+                    <p>Hạt chuyển động không theo một đường thẳng cố định.</p>
+                </article>
+
+                <article class="step-card">
+                    <span class="step-number">04</span>
+                    <div class="step-icon" aria-hidden="true">⚗</div>
+                    <h3>Giải thích hiện tượng</h3>
+                    <p>Chuyển động là kết quả của những va chạm không cân bằng từ các phân tử môi trường.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p><strong>Brownian Motion</strong> <span>—</span> Khám phá thế giới vi mô</p>
+    </footer>
+</body>
+</html>
